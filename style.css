@@ -1,0 +1,47 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(120deg, #89f7fe, #66a6ff);
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  margin-top: 80px;
+}
+
+h1 {
+  color: white;
+  animation: float 2s infinite ease-in-out;
+}
+
+a {
+  display: block;
+  margin: 15px auto;
+  padding: 12px;
+  width: 220px;
+  background: white;
+  border-radius: 10px;
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+}
+
+a:hover {
+  transform: scale(1.1);
+  background: #ffeaa7;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  margin: auto;
+}

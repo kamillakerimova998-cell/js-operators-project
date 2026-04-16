@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Operators Game</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .game-box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 400px;
+      margin: auto;
+    }
+
+    .fall {
+      font-size: 30px;
+      position: relative;
+      animation: drop 2s infinite;
+    }
+
+    @keyframes drop {
+      0% { top: 0; opacity: 1; }
+      100% { top: 100px; opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="game-box">
+  <h2>🎮 Operators Game</h2>
+
+  <p>Guess the result:</p>
+  <div class="fall">5 + 3 = ?</div>
+
+  <input id="answer" type="number" placeholder="Your answer">
+  <button onclick="check()">Check</button>
+
+  <p id="msg"></p>
+
+  <a href="index.html">⬅ Back</a>
+</div>
+
+<script>
+function check() {
+  let ans = Number(document.getElementById("answer").value);
+
+  if (ans === 8) {
+    document.getElementById("msg").innerHTML = "🎉 Correct!";
+  } else {
+    document.getElementById("msg").innerHTML = "❌ Try again!";
+  }
+}
+</script>
+
+</body>
+</html>
